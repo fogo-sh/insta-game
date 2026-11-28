@@ -9,8 +9,8 @@
     "format": "vp fmt"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
-    "vite-plus": "1.6.0"
+    "@types/node": "26.6.10",
+    "vite-plus": "1.8.0"
   },
   "engines": {
     "node": "^24.11.0 || >=26.0.0"
