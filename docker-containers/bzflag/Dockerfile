@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM golang:1.27.4-bookworm AS go-builder
+FROM --platform=$BUILDPLATFORM golang:1.27.5-bookworm AS go-builder
 ARG TARGETARCH
 WORKDIR /build
 COPY go.mod go.sum ./
